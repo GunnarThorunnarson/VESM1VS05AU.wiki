@@ -1,1 +1,1 @@
-_Gunnar Þ - Verksmiðja 1 - Tölvubraut - Tækniskólinn_
+_Gunnar Þórunnarson - Verksmiðja 1 - Tölvubraut - Tækniskólinn_
