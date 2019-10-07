@@ -7,6 +7,3 @@
 * [Myndband](https://www.youtube.com/watch?v=4B0XNThjO0E)
 * [Markdown](https://guides.github.com/features/mastering-markdown/)
 
-### Rökrásir
-* [Rökaðgerðir](https://is.wikipedia.org/wiki/R%C3%B6ka%C3%B0ger%C3%B0)
-* [Ben Eater](https://www.youtube.com/user/eaterbc/featured)
