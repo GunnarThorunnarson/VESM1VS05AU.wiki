@@ -1,3 +1,1 @@
-Inngangstexti og yfirlit yfir verkefni og efni í áfanganum Verksmiðja 1 
-
-væntanlegt ... 
+Skoðaðu efnisyfirlit hér á hægri hönd til að sjá nánari upplýsingar.
