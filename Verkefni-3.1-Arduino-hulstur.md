@@ -1,6 +1,6 @@
-# Atriði sem þarf að koma fyrir hér í skýrslu:
+## Atriði sem þarf að koma fyrir hér í skýrslu:
 
-## Að búa til hulstur (e. casing) fyrir Arduino Uno
+### Að búa til hulstur (e. casing) fyrir Arduino Uno
 
 * skrifa smá texti um þörfina, notkun og tilgang hönnunar
 * taka saman helstu atriði er viðkemur hönnun sem og vandamál sem þarf að leysa.
