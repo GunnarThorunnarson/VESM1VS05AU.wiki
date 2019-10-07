@@ -3,9 +3,9 @@ Hér koma helstu upplýsingar og atriði er koma að hönnunina, mælingar, mynd
 
 [Sýnidæmi](http://www.whatimade.today/3d-printing-experiences-finishing-a-project-in-style/)
 
-Atriði sem þarf að koma fyrir í skýrslu:
+## Atriði sem þarf að koma fyrir í skýrslu:
 
-## Að búa til hulstur (e. casing) fyrir Arduino Uno
+### Að búa til hulstur (e. casing) fyrir Arduino Uno
 
 * skrifa smá texti um þörfina, notkun og tilgang hönnunar
 * taka saman helstu atriði er viðkemur hönnun sem og vandamál sem þarf að leysa.
