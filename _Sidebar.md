@@ -1,4 +1,4 @@
-**Verkefni**
+# **Verkefni**
 * [Verkefni 3.1 Arduino hulstur](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
 * Verkefni 3.2 Geymslukassi 
 
