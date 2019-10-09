@@ -12,4 +12,5 @@
 
 ![Mynd af hönnun og mælingar](https://github.com/GunnarThorunnarson/Verksmidja1/blob/master/Myndir/teikning1.png)
 
-[Sýnidæmi](http://www.whatimade.today/3d-printing-experiences-finishing-a-project-in-style/)
+* [Sýnidæmi](http://www.whatimade.today/3d-printing-experiences-finishing-a-project-in-style/)
+* [Sýnidæmi af tilbúnu Arduino hulstri](https://www.tinkercad.com/learn/overview/OAA3GFTIRXTO5NZ;collectionId=OY5L5E8IRXTI47Z)
