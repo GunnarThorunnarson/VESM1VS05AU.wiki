@@ -15,9 +15,9 @@
 * [Sýnidæmi af skýrslu](http://www.whatimade.today/3d-printing-experiences-finishing-a-project-in-style/)
 * [Sýnidæmi af tilbúnu Arduino hulstri](https://www.tinkercad.com/learn/overview/OAA3GFTIRXTO5NZ;collectionId=OY5L5E8IRXTI47Z)
 
-## Gott að vita
+### Gott að vita
 * gott að hafa 1-2mm svigrúm fyrir göt (e. cutout)
-* Skekkjumörk (e. margin) á 3D prentara er +/- 0.1 - 0.2 mm í prentun
+* skekkjumörk (e. margin) á 3D prentara er +/- 0.1 - 0.2 mm í prentun
 * PLA plast: Langar hliðar sem eru láréttar prentast út sterkara en ef sama hönnun væri lóðrétt. 
-* Ef gera á lok sem á að smella (e. friction fit) þá þarf að gera ráð fyrir að það sé ca. 0.1-0.2mm minna í ummál.
+* ef gera á lok sem á að smella (e. friction fit) þá þarf að gera ráð fyrir að það sé ca. 0.1-0.2mm minna í ummál.
 * veggir ættu að vera 2-3mm á þykkt (meira er óþarfi og tekur langan tíma að 3D prenta)
