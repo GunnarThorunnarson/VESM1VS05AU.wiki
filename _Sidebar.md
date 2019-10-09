@@ -1,6 +1,13 @@
 ### Verkefni
 * [Verkefni 3.1 Arduino hulstur](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
-* Verkefni 3.2 Geymslukassi 
+* Verkefni 3.2 Geymslukassi utan um Arduino verkefni
+
+### Tinkercad
+* [Tinkercad: 3D hönnunartól](https://www.tinkercad.com/learn/designs)
+* [Tinkercad tutorials(myndbönd)](https://promoambitions.com/tinkercad/)
+
+### Incscape
+* [Inkscape: 2D hönnunartól](https://inkscape.org/)
 
 ### Að vinna með Wiki
 * [About wikis](https://help.github.com/en/articles/about-wikis)
