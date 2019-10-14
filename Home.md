@@ -1,1 +1,1 @@
-Skoðaðu efnisyfirlit hér á hægri hönd til að sjá nánari upplýsingar.
+Sjá efnisyfirlit fyrir verkefnalýsingu og bjargir. 
