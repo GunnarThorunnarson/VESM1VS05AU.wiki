@@ -1,8 +1,8 @@
 ## Að búa til hulstur (e. casing) fyrir Arduino Uno
 
-### Atriði sem þarf að koma fyrir hér í skýrslu:
+### Atriði sem þarf að koma fyrir í skýrslu á wiki:
 
-* Skrifa smá um tilgang og notkun hönnunar.
+* Nokkur orð um tilgang og notkun hönnunar.
 * Taka saman helstu atriði og vandamál sem þarf að leysa.
 * Mælingar og skjámynd af hönnun með mælingum í Tinkercad. 
 * Verkferlið; hvað var notað, hvað var gert og hvernig.
