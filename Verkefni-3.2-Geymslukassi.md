@@ -1,4 +1,4 @@
-## Hannaðu kassa utan um ýmis Arduino verkefni 
+## Hannaðu kassa utan um Arduino verkefni 
 
 * Notaðu Inkscape til að hanna kassa fyrir laser prentun.
 * Gerðu þína eigin SVG teikningu á lokið.
