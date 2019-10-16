@@ -1,6 +1,6 @@
 ### Verkefni
 * [Verkefni 3.1 Arduino hulstur](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
-* Verkefni 3.2 Geymslukassi (væntanlegt)
+* [Verkefni 3.2 Geymslukassi](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi) 
 
 ### Tinkercad
 * [Tinkercad: 3D hönnunartól](https://www.tinkercad.com/learn/designs)
