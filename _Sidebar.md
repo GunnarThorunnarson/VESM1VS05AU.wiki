@@ -7,7 +7,10 @@
 * [Tinkercad tutorials(myndbönd)](https://promoambitions.com/tinkercad/)
 
 ### Incscape
-* [Inkscape: 2D hönnunartól](https://inkscape.org/)
+* [Inkscape learn](https://inkscape.org/learn/)
+* [Inkscape Explained (myndbönd)](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
+* [Tólin útskýrð (myndbönd)](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
+* [Inkscape viðbætur](https://inkscape.org/gallery/=extension/)
 
 ### Að gera skýrslu í Wiki
 * [About wikis](https://help.github.com/en/articles/about-wikis)
