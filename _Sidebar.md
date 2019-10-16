@@ -9,10 +9,10 @@
 
 ### Tinkercad
 * [Tinkercad: 3D hönnunartól](https://www.tinkercad.com/learn/designs)
-* [Tinkercad tutorials(myndbönd)](https://promoambitions.com/tinkercad/)
+* [Tinkercad tutorials](https://promoambitions.com/tinkercad/)
 
 ### Incscape
 * [Inkscape learn](https://inkscape.org/learn/)
-* [Inkscape Explained (myndbönd)](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
-* [Tólin útskýrð (myndbönd)](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
+* [Inkscape Explained](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
+* [Tólin útskýrð](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
 * [Inkscape viðbætur](https://inkscape.org/gallery/=extension/)
