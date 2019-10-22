@@ -1,7 +1,7 @@
 Verkefni 3 (20%)
 
-* 3.1 Arduino hulstur (Tinkercad) (10%)
-* 3.2 Geymslukassi (Inkscape) (10%)
+* 3.1 Arduino hulstur (Tinkercad) 
+* 3.2 Geymslukassi (Inkscape) 
 
 Sjá efnisyfirlit fyrir nánari verkefnalýsingu og bjargir. 
 
