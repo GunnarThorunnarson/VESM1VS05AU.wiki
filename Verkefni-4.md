@@ -15,7 +15,7 @@
 
 ### Spurningar:
 1. Hvað er þetta á Arduino og hlutverk þess?
-![Arduino Uno]()
+![ARduino Uno](https://github.com/GunnarThorunnarson/Verksmidja1/blob/master/Myndir/Arduino.png)
 1. Að hvaða leyti er gagnapinni 13 sérstakur í Arduino Uno?
 1. Hver er munurinn á digtial og analog input pinnum?
 1. Hjá sumum digital pinnum er tilda merki (~) fyrir PWM. Hvað er e. Pulse Width Modulation (PWM) og fyrir hvað er það notað?
