@@ -8,12 +8,10 @@ Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 * 5.3  Using the Serial Monitor
 * 5.4  Photorestistor (Analog Input)
 * 5.5  Ultrasonic Distance Sensor
-* 5.6  Project 5: Mood Cue  (server motor)
+* 5.6  Project 5: Mood Cue  (server motor) 
 * 5.7  Project 6: Light Theremin (hátalari og ljósviðnám)
 
 Taktu myndbönd sem sýnir Arduino, brauðbretti, íhluti og kóða í keyrslu í ofangreindum verkefnum.
-
-**Ath** þetta er ekki endilega tæmandi listi, það gæt bæst við fleiri e. tutorials í verkefni 5
 
 ### Námsmat og skil
 Gefið er fullt fyrir rétt svör og lausnir, hálft ef ábótavant.
