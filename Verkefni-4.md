@@ -1,13 +1,13 @@
 ## Gerðu eftirfarandi e. tutorials og svaraðu spurningunum.
 
 * 4.1 Vélbúnaður og blink: Ladyada´s lesson 0, 1 og 2
-  https://learn.adafruit.com/series/ladyadas-learn-arduino
+  <br />https://learn.adafruit.com/series/ladyadas-learn-arduino
 
 * 4.2 LEDs (blink og brauðbretti)
-  https://learn.adafruit.com/adafruit-arduino-lesson-2-leds/overview
+  <br />https://learn.adafruit.com/adafruit-arduino-lesson-2-leds/overview
 
 * 4.3 RGB LEDs
-  https://learn.adafruit.com/adafruit-arduino-lesson-3-rgb-leds
+  <br />https://learn.adafruit.com/adafruit-arduino-lesson-3-rgb-leds
 
   Skoðaðu einnig:
   *  TinkerCad Projects: Fading LED With Analog Output
