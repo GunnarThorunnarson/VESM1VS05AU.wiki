@@ -2,6 +2,7 @@
 
 Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 [Learn Arduino](https://www.tinkercad.com/learn/project-gallery;collectionId=OMOZACHJ9IR8LRE)
+og svaraðu eftirfarandi spurningum þar sem það á við.
 
 * 5.1  Pushbutton (Digital Input)
 * 5.2  Potentiometer (Analog Input)
@@ -20,3 +21,4 @@ Skilaðu á Innu vefslóð á GitHub Repository Wiki sem inniheldur:
 
 * tengla á myndbönd sem sýna Arduino, brauðbretti, íhluti og kóða í keyrslu í verkefnum 
 * tengla á kóðaskrár í e. repository)
+* svör við spurningum
