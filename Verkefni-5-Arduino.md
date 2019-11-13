@@ -5,7 +5,7 @@ Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 og svaraðu spurningum þar sem það á við (væntanlegt). 
 
 * 5.1  Pushbutton (Digital Input)
-  <br> Getur þú breytt kóðanum þannig að með að ýta á takkann þá sé slökkt á LED ljósinu sem myndi annars lýsa stöðugt.
+  <br> _Breyttu kóðanum þannig að með að ýta á takkann þá sé slökkt á LED ljósinu sem myndi annars lýsa stöðugt._
   <br> _Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?_
   <br> _Afhverju þarf pinni 2 að vera tengdur við jörð?_
 * 5.2  Potentiometer (Analog Input)
