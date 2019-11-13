@@ -5,8 +5,8 @@ Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 og svaraðu spurningum þar sem það á við (væntanlegt). 
 
 * 5.1  Pushbutton (Digital Input)
-  <br> Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð(GND)?
-  <br> Afhverju þarf pin2 að vera tengt við jörð?
+  <br> Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?
+  <br> Afhverju þarf pinni 2 að vera tengdur við jörð?
 * 5.2  Potentiometer (Analog Input)
 * 5.3  Using the Serial Monitor
 * 5.4  Photorestistor (Analog Input)
