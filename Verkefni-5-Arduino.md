@@ -6,7 +6,7 @@ og svaraðu spurningum þar sem það á við (væntanlegt).
 
 * 5.1  Pushbutton (Digital Input)
   <br> _Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?_
-  <br> _Afhverju þarf pinni 2 að vera tengdur við jörð?
+  <br> _Afhverju þarf pinni 2 að vera tengdur við jörð?_
 * 5.2  Potentiometer (Analog Input)
 * 5.3  Using the Serial Monitor
 * 5.4  Photorestistor (Analog Input)
