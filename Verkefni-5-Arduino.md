@@ -1,4 +1,4 @@
-## Verkefni 5 (15%) 
+## Verkefni 5 (15%) - (í vinnslu)
 
 Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 [Learn Arduino](https://www.tinkercad.com/learn/project-gallery;collectionId=OMOZACHJ9IR8LRE)
@@ -15,13 +15,12 @@ og svaraðu spurningum þar sem það á við (væntanlegt).
 * 5.6  Project 5: Mood Cue  (server motor) 
 * 5.7  Project 6: Light Theremin (hátalari og ljósviðnám)
 
-Taktu myndbönd sem sýnir Arduino, brauðbretti, íhluti og kóða í keyrslu í ofangreindum verkefnum.
 
 ### Námsmat og skil
 Gefið er fullt fyrir fullnægjandi lausnir, hálft ef ábótavant.
 
 Skilaðu á Innu vefslóð á GitHub Repository Wiki sem inniheldur:
 
-* tengla á myndbönd sem sýna Arduino, brauðbretti, íhluti og kóða í keyrslu í verkefnum 
+* tengla á myndbönd sem sýna Arduino, brauðbretti, íhluti og kóða í keyrslu í ofangreindum verkefnum. Inná myndbandi þarf að koma fram nafn og ártal. 
 * tengla á kóðaskrár í e. repository)
 * svör við spurningum
