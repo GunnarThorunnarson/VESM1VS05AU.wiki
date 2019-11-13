@@ -2,7 +2,7 @@
 
 Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 [Learn Arduino](https://www.tinkercad.com/learn/project-gallery;collectionId=OMOZACHJ9IR8LRE)
-og svaraðu eftirfarandi spurningum þar sem það á við (væntanlegt).
+og svaraðu spurningum þar sem það á við (væntanlegt). 
 
 * 5.1  Pushbutton (Digital Input)
 * 5.2  Potentiometer (Analog Input)
