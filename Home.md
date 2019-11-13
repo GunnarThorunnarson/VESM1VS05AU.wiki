@@ -1,3 +1,3 @@
-Verksmiðja 1
+# Verksmiðja 1
 Sjá efnisyfirlit fyrir verkefnalýsingar og bjargir. 
 
