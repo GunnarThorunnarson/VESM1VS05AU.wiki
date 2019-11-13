@@ -3,7 +3,7 @@
 Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 [Learn Arduino](https://www.tinkercad.com/learn/project-gallery;collectionId=OMOZACHJ9IR8LRE):
 
-* 5.1  Pushbutton (Digital Input
+* 5.1  Pushbutton (Digital Input)
 * 5.2  Potentiometer (Analog Input)
 * 5.3  Using the Serial Monitor
 * 5.4  Photorestistor (Analog Input)
