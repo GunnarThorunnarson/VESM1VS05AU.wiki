@@ -13,7 +13,7 @@ Taktu myndbönd sem sýnir Arduino, brauðbretti, íhluti og kóða í keyrslu �
 
 **Ath** þetta er ekki tæmandi listi, það munu bætast við fleiri e. tutorials á næstu dögum sem falla undir verkefni 5
 
-## Námsmat og skil
+### Námsmat og skil
 Gefið er fullt fyrir rétt svör og lausnir, hálft ef ábótavant.
 
 Skilaðu á Innu vefslóð á GitHub Repository Wiki sem inniheldur:
