@@ -1,6 +1,7 @@
 ### Verkefni
 * [Verkefni 3.1 Arduino hulstur](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.1-Arduino-hulstur)
 * [Verkefni 3.2 Geymslukassi](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi) 
+* [Verkefni 4 Arduino](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-4)
 * [Verkefni 5 Arduino](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-5-Arduino)
 
 ### Að gera skýrslu í Wiki
