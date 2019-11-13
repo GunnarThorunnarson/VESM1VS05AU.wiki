@@ -14,10 +14,9 @@ Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 Taktu myndbönd sem sýnir Arduino, brauðbretti, íhluti og kóða í keyrslu í ofangreindum verkefnum.
 
 ### Námsmat og skil
-Gefið er fullt fyrir rétt svör og lausnir, hálft ef ábótavant.
+Gefið er fullt fyrir fullnægjandi lausnir, hálft ef ábótavant.
 
 Skilaðu á Innu vefslóð á GitHub Repository Wiki sem inniheldur:
 
 * tengla á myndbönd sem sýna Arduino, brauðbretti, íhluti og kóða í keyrslu í verkefnum 
-* tengla á kóðaskrárnar í e. repository)
-* svör við spurningum (þar sem það á við).
+* tengla á kóðaskrár í e. repository)
