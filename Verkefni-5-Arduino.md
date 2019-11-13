@@ -11,4 +11,4 @@ Gerðu eftirfarandi e. tutorials á TinkerCad:
 
 Taktu myndbönd sem sýnir Arduino, brauðbretti, íhluti og kóða í keyrslu í verkefnum.
 
-**Ath **þetta er ekki tæmandi listi, það munu bætast við fleiri e. tutorials á næstu dögum sem falla undir verkefni 5
+**Ath** þetta er ekki tæmandi listi, það munu bætast við fleiri e. tutorials á næstu dögum sem falla undir verkefni 5
