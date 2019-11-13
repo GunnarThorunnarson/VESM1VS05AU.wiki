@@ -1,4 +1,4 @@
-Verkefni 5 - 15%
+Verkefni 5 (15%)
 
 Gerðu eftirfarandi e. tutorials á TinkerCad:
 [Learn Arduino](https://www.tinkercad.com/learn/project-gallery;collectionId=OMOZACHJ9IR8LRE):
