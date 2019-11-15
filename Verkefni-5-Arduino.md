@@ -15,7 +15,7 @@ og svaraðu spurningum þar sem það á við (væntanlegt).
    1. _Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?_
 * 5.4  Photorestistor (Analog Input)
    1. _Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?_<br>
-      _analogWrite(9, map(sensorValue, 0, 1023, 0, 255));_
+       `analogWrite(9, map(sensorValue, 0, 1023, 0, 255));`
 * 5.5  Ultrasonic Distance Sensor
 * 5.6  Project 5: Mood Cue  (server motor) 
 * 5.7  Project 6: Light Theremin (hátalari og ljósviðnám)
