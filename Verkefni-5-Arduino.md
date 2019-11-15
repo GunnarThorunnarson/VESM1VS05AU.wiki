@@ -9,6 +9,8 @@ og svaraðu spurningum þar sem það á við (væntanlegt).
    1. _Afhverju þarf pinni 2 að vera tengdur við jörð?_
    1. _Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt._
 * 5.2  Potentiometer (Analog Input)
+   1. _Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?_
+   1. _Hvað gerist ef við tengjum digital skynjara við analog pinna?_
 * 5.3  Using the Serial Monitor
 * 5.4  Photorestistor (Analog Input)
 * 5.5  Ultrasonic Distance Sensor
