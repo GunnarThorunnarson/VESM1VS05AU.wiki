@@ -12,6 +12,7 @@ og svaraðu spurningum þar sem það á við (væntanlegt).
    1. _Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?_
    1. _Hvað gerist ef við tengjum digital skynjara við analog pinna?_
 * 5.3  Using the Serial Monitor
+   1. _Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?_
 * 5.4  Photorestistor (Analog Input)
 * 5.5  Ultrasonic Distance Sensor
 * 5.6  Project 5: Mood Cue  (server motor) 
