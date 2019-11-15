@@ -1,8 +1,8 @@
-## Verkefni 5 (15%) - (í vinnslu)
+## Verkefni 5 (15%) 
 
 Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 [Learn Arduino](https://www.tinkercad.com/learn/project-gallery;collectionId=OMOZACHJ9IR8LRE)
-og svaraðu spurningum þar sem það á við (væntanlegt). 
+og svaraðu spurningum þar sem það á við (í vinnslu). 
 
 * 5.1  Pushbutton (Digital Input)
    1. _Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?_
