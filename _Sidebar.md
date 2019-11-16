@@ -20,6 +20,6 @@
 * [Inkscape viðbætur](https://inkscape.org/gallery/=extension/)
 * [A pressfit design](http://wiki.fablab.is/wiki/Inkscape_how_to_make_a_pressfit_design)
 
-### Rafmagn
+### Hitt og þetta
 * [Analog and Digital](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Analog-and-digital)
 
