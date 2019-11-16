@@ -17,6 +17,8 @@ og svaraðu spurningum þar sem það á við (í vinnslu).
    1. _Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?_<br>
        `analogWrite(9, map(sensorValue, 0, 1023, 0, 255));`
 * 5.5  Ultrasonic Distance Sensor
+    1. _Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra._
+    1. _Hvað gerir timeout í eftirfarandi falli? `pulseIn(pin, value, timeout);`_
 * 5.6  Project 5: Mood Cue  (server motor) 
 * 5.7  Project 6: Light Theremin (hátalari og ljósviðnám)
 
