@@ -20,7 +20,7 @@ og svaraðu spurningum þar sem það á við (í vinnslu).
     1. _Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra._
     1. _Hvað gerir timeout í eftirfarandi falli? `pulseIn(pin, value, timeout);`_
 * 5.6  Project 5: Mood Cue  (server motor) 
-    1. _Hvers vegna þarf að nota rafþéttir (e. capacitor) og hveð ber að varast við notkun þeirra?_
+    1. _Hvers vegna þarf að nota rafþéttir (e. capacitor) og hvað ber að varast við notkun þeirra?_
     1. _Afhverju snýst servo motor venjulega aðeins í hálfhring (180 gráður) en ekki í heilan hring (360 gráður)?_
 * 5.7  Project 6: Light Theremin (hátalari og ljósviðnám)
 
