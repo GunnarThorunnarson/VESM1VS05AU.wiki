@@ -2,7 +2,7 @@
 
 Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 [Learn Arduino](https://www.tinkercad.com/learn/project-gallery;collectionId=OMOZACHJ9IR8LRE)
-og svaraðu spurningum(í vinnslu). 
+og svaraðu spurningum. 
 
 * 5.1  **Pushbutton (Digital Input) (2%)**
    1. _Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?_
