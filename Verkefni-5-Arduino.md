@@ -23,6 +23,8 @@ og svaraðu spurningum(í vinnslu).
     1. _Hvers vegna þarf að nota rafþéttir (e. capacitor) og hvað ber að varast við notkun þeirra?_
     1. _Afhverju snýst servo motor venjulega aðeins í hálfhring (180 gráður) en ekki í heilan hring (360 gráður)?_
 * 5.7  **Project 6: Light Theremin (hátalari og ljósviðnám) (2.5%)**
+    1. _Hvað er verkhlutfall (e. duty cycle) og hvernig tengist það tíðni (e. frequency)?_
+    1. _Tíðni (e. frequnzy) er mæld í Hertz (Hz). Útskýrðu hvernig það er gert._
 
 
 ### Námsmat og skil
