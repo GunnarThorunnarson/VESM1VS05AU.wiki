@@ -27,14 +27,14 @@
 
 **Einkunn 10**
 * Skýrsla er fullnægjandi, sjá gátlista hér að ofan í verkefnalýsingu
-* 3D prentun á Arduino Casing virkar skv. 3D teikningu og er nothæft (lokið virkar og Arduino passar í )
+* 3D prentun á Arduino hulstur virkar skv. 3D teikningu og er nothæft (lokið virkar og Arduino passar í )
 * Boxið er með SVG mynd og LaserPrentun heppnaðist skv hönnun í Inkscape.
 
 **Einkunn 7.5**
-Eitt af ofangreindum atriðum er ábótavant.
+Skýrsla, Arduino hulstur eða boxið er ábótavant.
 
 **Einkunn 5**
-tvö af ofangreindum atriðum er ábótavant.
+Tvö af þremur eftirtöldu er ábótavant; skýrslan, Arduino hulstur, Boxið.
 
 **Einkunn 2.5**
-öll ofangreind atriði eru ábótavant.
+Skýrsla, Arduino hulstur og skýrslan eru ábótavant.
