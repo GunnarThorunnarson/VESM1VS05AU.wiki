@@ -26,9 +26,9 @@
 ### Námsmat fyrir verkefni 3.1 og 3.2 
 
 **Einkunn 10**
-  Skýrsla er fullnægjandi, sjá gátlista hér að ofan í verkefnalýsingu
-  3D prentun á Arduino Casing virkar skv. 3D teikningu og er nothæft (lokið virkar og Arduino passar í )
-  Boxið er með SVG mynd og LaserPrentun heppnaðist skv hönnun í Inkscape.
+* Skýrsla er fullnægjandi, sjá gátlista hér að ofan í verkefnalýsingu
+* 3D prentun á Arduino Casing virkar skv. 3D teikningu og er nothæft (lokið virkar og Arduino passar í )
+* Boxið er með SVG mynd og LaserPrentun heppnaðist skv hönnun í Inkscape.
 
 **Einkunn 7.5**
 Eitt af ofangreindum atriðum er ábótavant.
