@@ -5,7 +5,7 @@ Gerðu eftirfarandi e. tutorials á TinkerCad Arduino Projects:
 og svaraðu spurningum. 
 
 * 5.1  **Pushbutton (Digital Input) (2%)**
-   1. _Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?_
+   1. _Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)?_
    1. _Afhverju þarf pinni 2 að vera tengdur við jörð?_
    1. _Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt._
 * 5.2  **Potentiometer (Analog Input)(2%)**
