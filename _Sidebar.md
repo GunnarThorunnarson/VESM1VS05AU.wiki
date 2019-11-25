@@ -3,6 +3,7 @@
 * [Verkefni 3.2 Geymslukassi](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi) 
 * [Verkefni 4 Arduino](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-4)
 * [Verkefni 5 Arduino](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-5-Arduino)
+* [Lokaverkefni](https://github.com/gestskoli/VERK1_lokaverkefni_H19)
 
 ### Að gera skýrslu í Wiki
 * [About wikis](https://help.github.com/en/articles/about-wikis)
