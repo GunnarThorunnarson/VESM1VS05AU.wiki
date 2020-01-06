@@ -22,8 +22,8 @@
 * ef gera á lok sem á að smella (e. friction fit) þá þarf að gera ráð fyrir að það sé ca. 0.1-0.2mm minna í ummál.
 * veggir ættu að vera 2-3mm á þykkt (meira er óþarfi og tekur langan tíma að 3D prenta)
 
-
-### Námsmat fyrir verkefni 3.1 og 3.2 
+<!--
+### Námsmat 
 
 **Einkunn 10**
 * Skýrsla er fullnægjandi, sjá gátlista hér að ofan í verkefnalýsingu
@@ -38,3 +38,4 @@ Tvö af þremur eftirtöldu er ábótavant; skýrslan, Arduino hulstur, Boxið.
 
 **Einkunn 2.5**
 Skýrsla, Arduino hulstur og skýrslan eru ábótavant.
+-->
