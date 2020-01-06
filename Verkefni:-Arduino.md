@@ -1,3 +1,4 @@
+<!--
 ## Gerðu eftirfarandi e. tutorials og svaraðu spurningunum.
 
 * 4.1 Vélbúnaður og blink: Ladyada´s lesson 0, 1 og 2
@@ -27,3 +28,5 @@ Skilaðu á Innu vefslóð á GitHub Repository Wiki sem inniheldur:
 * svör við spurningum
 * tengla á myndbönd sem sýna Arduino, brauðbretti, íhluti og kóða í keyrslu í verkefnum 4.2 og 4.3
 * tengla á kóðaskrárnar í e. repository.
+
+-->
