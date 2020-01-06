@@ -12,7 +12,7 @@
 
 ![Mynd af hönnun og mælingar](https://github.com/GunnarThorunnarson/Verksmidja1/blob/master/Myndir/teikning1.png)
 
-* [Sýnidæmi af skýrslu](http://www.whatimade.today/3d-printing-experiences-finishing-a-project-in-style/)
+* [Sýnidæmi af skýrslu](https://github.com/tolvubraut/VESM-Haust19-Arduino-Hulstur/wiki/Verkefni-3.1-Adruino-case)
 * [Sýnidæmi af tilbúnu Arduino hulstri](https://www.tinkercad.com/learn/overview/OAA3GFTIRXTO5NZ;collectionId=OY5L5E8IRXTI47Z)
 
 ### Gott að vita
