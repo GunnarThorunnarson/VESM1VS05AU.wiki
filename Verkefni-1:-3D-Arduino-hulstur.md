@@ -13,11 +13,11 @@
 ![Mynd af hönnun og mælingar](https://github.com/GunnarThorunnarson/Verksmidja1/blob/master/Myndir/teikning1.png)
 
 * [Sýnidæmi af skýrslu](https://github.com/tolvubraut/VESM-Haust19-Arduino-Hulstur/wiki/Verkefni-3.1-Adruino-case)
-* [Sýnidæmi af tilbúnu Arduino hulstri](https://www.tinkercad.com/learn/overview/OAA3GFTIRXTO5NZ;collectionId=OY5L5E8IRXTI47Z)
+* [Sýnidæmi af tilbúnu Arduino hulstri (tutorial)](https://www.tinkercad.com/learn/overview/OAA3GFTIRXTO5NZ;collectionId=OY5L5E8IRXTI47Z)
 
 ### Gott að vita
 
-* Grunnhlutir í TinkerCad til að vinna útfrá er að finna í lista hægra megin: 
+* Grunnhlutir í TinkerCad til að vinna útfrá (í lista hægra megin í TinkerCad): 
   * Shape Generators -> Featured -> Adjustable Box
   * Circuits -> Components -> Arduino Uno R3
 * Bakhliðin á Arduino Uno hefur c.a. 1-2 mm málmenda sem TinkerCad teikning hefur ekki.
