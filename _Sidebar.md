@@ -16,6 +16,9 @@
 * [Markdown](https://guides.github.com/features/mastering-markdown/)
 
 <!--
+### Rafmagnsfræði
+* [Grunnatriði](https://www.instructables.com/lesson/Electricity-2/)
+
 ### Incscape
 * [Inkscape learn](https://inkscape.org/learn/)
 * [Inkscape Explained](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
