@@ -16,9 +16,7 @@
 
 
 #### Rafrásateikningar
-
-* [Reading Schematics (3 Parts)](https://www.youtube.com/playlist?list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC)
-
+* [Schematics: Passive Symbols (Part 1/3)](https://www.youtube.com/watch?v=AAsxnT8Rw9M&list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC&index=2)
 
 #### Tinkercad (gagnvirkar sýndaræfingar)
 
