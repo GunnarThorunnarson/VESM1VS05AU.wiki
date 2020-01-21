@@ -16,7 +16,6 @@
 * [How Elecricity works (10 mín)](https://www.youtube.com/watch?v=mc979OhitAg)
 * [Difference between AC and DC Current Explained (4:20 mín)](https://www.youtube.com/watch?v=vN9aR2wKv0U)
 
-#### Tinkercad: Gagnvirkar æfingar 
 
 
 
