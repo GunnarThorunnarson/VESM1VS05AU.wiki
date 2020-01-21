@@ -8,7 +8,7 @@
 
 ### Tinkercad
 * [Tinkercad: 3D hönnunartól](https://www.tinkercad.com/learn/designs)
-* [Tinkercad tutorials](https://promoambitions.com/tinkercad/)
+* [Tinkercad myndbönd](https://promoambitions.com/tinkercad/)
 
 ### Að gera skýrslu í Wiki
 * [About wikis](https://help.github.com/en/articles/about-wikis)
