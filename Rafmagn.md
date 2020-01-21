@@ -3,7 +3,7 @@
 1. [Lesson 1: Getting Started With Electronics](https://www.instructables.com/lesson/Getting-Started-With-Electronics/)
 1. [Lesson 3: Electricity](https://www.instructables.com/lesson/Electricity-2/)
 1. [Rafmagn, kafli 1 (bls 6 - 40)](https://vefir.mms.is/flettibaekur/namsefni/edlisfraedi1/#6)
-1. [Spenna straumur og viðnám, kafli 3.1](bls 59 - 65)(https://vefir.mms.is/flettibaekur/namsefni/edlisfraedi2/#60)
+1. [Spenna straumur og viðnám, kafli 3.1(bls 59 - 65](https://vefir.mms.is/flettibaekur/namsefni/edlisfraedi2/#60)
 
 #### Myndbönd og skýringar
 
