@@ -5,7 +5,7 @@
 * [Verkefni:Inkscape](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi) 
 * [Verkefni: Arduino](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-4)
 -->
-### Rafmagn og rafeindatækni
+### Rafeindafræði
 * [Rafmagn](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Rafmagn)
 * [Rafeindatækni](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Rafeindat%C3%A6kni)
 
