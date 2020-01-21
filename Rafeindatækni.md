@@ -1,8 +1,4 @@
 <!--
-
-### Rafeindafræði
-
-
 #### Lesefni
 
 1. [Takkar](https://www.instructables.com/lesson/Switches/)
@@ -13,6 +9,15 @@
 1. [Transistors](https://www.instructables.com/lesson/Transistors/)
 
 #### Myndbönd
+
+* [Viðnám og LED: Why use Current Limiting Resistors (5:09 mín)](https://www.youtube.com/watch?v=81zNcctopBI&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=5&t=0s)
+
+* [Pullup viðnám, með takka og LED (3:50 mín)](https://www.youtube.com/watch?v=wxjerCHCEMg&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=7&t=0s)
+
+
+#### Rafrásateikningar
+
+* [Reading Schematics (3 Parts)](https://www.youtube.com/playlist?list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC)
 
 
 #### Tinkercad (gagnvirkar sýndaræfingar)
@@ -31,6 +36,6 @@
 
 #### Verklegar æfingar (væntanlegt)
 
-#### Ítarefni
+#### Ítarefni (skoða betur)
 * [Basic Electronics Skills for Robotics](https://www.instructables.com/lesson/Basic-Electronics-Skills-for-Robotics/)
 -->
