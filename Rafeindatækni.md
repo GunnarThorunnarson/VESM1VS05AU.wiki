@@ -25,16 +25,16 @@ Tækla í VESM2
 
 #### Tinkercad (gagnvirkar sýndaræfingar)
 
-1. [Circuits: Getting Started tutorials](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
-  1. Start Simulating 
-  1. Editing Components
-  1. Wiring Components
-  1. Adding Components
+*. [Circuits: Getting Started tutorials](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
+   1. Start Simulating 
+   1. Editing Components
+   1. Wiring Components
+   1. Adding Components
 
-1. [Circuits: Skill builders](https://www.tinkercad.com/learn/project-gallery;collectionId=O2OZ3UNJ3OPN41A)
-  1. Introducing the breadboard
-  1. Ohm's Law
-  1. Serial and parallel Circuits
+*. [Circuits: Skill builders](https://www.tinkercad.com/learn/project-gallery;collectionId=O2OZ3UNJ3OPN41A)
+   1. Introducing the breadboard
+   1. Ohm's Law
+   1. Serial and parallel Circuits
 
 
 <!--
