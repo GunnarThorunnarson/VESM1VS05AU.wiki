@@ -30,4 +30,7 @@
 
 
 #### Verklegar æfingar (væntanlegt)
+
+#### Ítarefni
+* [Basic Electronics Skills for Robotics](https://www.instructables.com/lesson/Basic-Electronics-Skills-for-Robotics/)
 -->
