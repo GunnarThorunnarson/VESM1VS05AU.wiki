@@ -15,4 +15,5 @@
 
 
 #### Tinkercad (gagnvirkar æfingar)
+* [Circuits: Getting Started tutorials](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
 -->
