@@ -8,7 +8,7 @@
 
 ### Tinkercad
 * [Tinkercad: 3D hönnunartól](https://www.tinkercad.com/learn/designs)
-* [Tinkercad myndbönd](https://promoambitions.com/tinkercad/)
+* [Myndbönd: Tips and Tricks](https://promoambitions.com/tinkercad/)
 
 ### Að gera skýrslu í Wiki
 * [About wikis](https://help.github.com/en/articles/about-wikis)
@@ -17,7 +17,8 @@
 
 <!--
 ### Rafmagnsfræði
-* [Grunnatriði](https://www.instructables.com/lesson/Electricity-2/)
+* [Rafmagn]()
+* [Rafeindafræði]()
 
 ### Incscape
 * [Inkscape learn](https://inkscape.org/learn/)
