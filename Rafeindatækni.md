@@ -18,7 +18,7 @@ Tækla í VESM2
 * [Afhverju að nota viðnám með hnapp en ekki bara vír og hve mikið viðnám þarf?](https://www.youtube.com/watch?v=u3Xiy2DVnI4&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=11&t=0s)
 
 
-#### Rafrásateikningar
+#### Rafrásateikningar 
 
 * [Schematics: Passive Symbols (Part 1/3)](https://www.youtube.com/watch?v=AAsxnT8Rw9M&list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC&index=2)
 
@@ -37,9 +37,13 @@ Tækla í VESM2
    1. Serial and parallel Circuits
 
 
-<!--
-#### Verklegar æfingar (væntanlegt)
+#### Verklegar æfingar 
+1. [All About LEDs: A detailed introduction on how to use LEDs](https://learn.adafruit.com/all-about-leds/overview)
 
+<br><br>
+Meira væntanlegt (í vinnslu)
+
+<!--
 * Aflgjafi
 * Leiðarar og að strípa vír
 * Led og viðnám.
