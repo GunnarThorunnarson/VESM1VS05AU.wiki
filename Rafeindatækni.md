@@ -40,8 +40,7 @@ Tækla í VESM2
 #### Verklegar æfingar 
 1. [All About LEDs: A detailed introduction on how to use LEDs](https://learn.adafruit.com/all-about-leds/overview)
 
-<br><br>
-Meira væntanlegt (í vinnslu)
+
 
 <!--
 * Aflgjafi
