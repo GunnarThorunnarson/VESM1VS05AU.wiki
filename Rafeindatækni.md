@@ -50,6 +50,17 @@ Tækla í VESM2
 * Að nota mælir
 * Að lesa og teikna rafmagnsteikningu
 
+#### Ohmslögmálið
+Ohms lögmálið dæmi og lesefni ef þið viljið nota...
+
+Hér eru dæmi og spurningar um ohms lögmálið
+https://www.allaboutcircuits.com/worksheets/ohms-law/
+
+Hér eru sömu dæmin með svör
+https://www.allaboutcircuits.com/worksheets/ohms-law-worksheet/
+
+lesefni: https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/
+
 #### Ítarefni (skoða betur)
 
 * [Basic Electronics Skills for Robotics](https://www.instructables.com/lesson/Basic-Electronics-Skills-for-Robotics/)
