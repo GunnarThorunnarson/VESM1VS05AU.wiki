@@ -21,6 +21,9 @@
 * [Einfaldar raðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/)
 * [Einfaldar hliðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
 * [What is a Series-Parallel Circuit?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-7/what-is-a-series-parallel-circuit/)
+
+* [Verkefni: Series-Parallel DC Circuits](https://www.allaboutcircuits.com/worksheets/series-parallel-dc-circuits/)
+
 -->
 
 #### Rafrásateikningar 
