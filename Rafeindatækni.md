@@ -14,6 +14,15 @@
 
 * [Ohm's Law](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/)
 
+<!--
+#### Rafrásir 
+
+* [What are “Series” and “Parallel” Circuits?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/what-are-series-and-parallel-circuits/)
+* [Einfaldar raðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/)
+* [Einfaldar hliðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
+* [What is a Series-Parallel Circuit?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-7/what-is-a-series-parallel-circuit/)
+-->
+
 #### Rafrásateikningar 
 
 * [Schematics: Passive Symbols (Part 1/3)](https://www.youtube.com/watch?v=AAsxnT8Rw9M&list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC&index=2)
