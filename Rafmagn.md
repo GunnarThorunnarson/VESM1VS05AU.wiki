@@ -1,10 +1,10 @@
 #### Lesefni á ensku
 
-1. [Lesson 3: Electricity](https://www.instructables.com/lesson/Electricity-2/)
+* [Lesson 3: Electricity](https://www.instructables.com/lesson/Electricity-2/)
 
 #### Lesefni á íslensku.
-1. [Rafmagn, kafli 1 (bls 6 - 40)](https://vefir.mms.is/flettibaekur/namsefni/edlisfraedi1/#6)
-1. [Spenna straumur og viðnám, kafli 3.1(bls 59 - 65](https://vefir.mms.is/flettibaekur/namsefni/edlisfraedi2/#60)
+* [Rafmagn, kafli 1 (bls 6 - 40)](https://vefir.mms.is/flettibaekur/namsefni/edlisfraedi1/#6)
+* [Spenna straumur og viðnám, kafli 3.1(bls 59 - 65](https://vefir.mms.is/flettibaekur/namsefni/edlisfraedi2/#60)
 
 #### Myndbönd og skýringar
 
