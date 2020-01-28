@@ -13,7 +13,7 @@
 
 #### Kirchhoff's Voltage Law (KVL)
 
-_In any 'loop' of a circuit, the voltages must balance: the amount generated = the amount used_
+* _In any 'loop' of a circuit, the voltages must balance: the amount generated = the amount used_
 
 #### Ohmslögmálið
 
