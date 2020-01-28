@@ -25,6 +25,9 @@ _In any 'loop' of a circuit, the voltages must balance: the amount generated = t
 
 * [Schematics: Passive Symbols (Part 1/3)](https://www.youtube.com/watch?v=AAsxnT8Rw9M&list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC&index=2)
 
+#### að nota mælitæki
+
+*[How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/introduction)
 
 #### Tinkercad (gagnvirkar sýndaræfingar)
 
