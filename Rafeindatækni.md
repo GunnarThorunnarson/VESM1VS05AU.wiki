@@ -29,6 +29,9 @@ _In any 'loop' of a circuit, the voltages must balance: the amount generated = t
 
 *[How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/introduction)
 
+
+### Verkefni og æfingar
+
 #### Tinkercad (gagnvirkar sýndaræfingar)
 
 * [Circuits: Getting Started tutorials](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
