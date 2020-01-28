@@ -19,7 +19,7 @@ Tækla í VESM2
 
 #### Kirchhoff's Voltage Law (KVL)
 
-__In any 'loop' of a circuit, the voltages must balance: the amount generated = the amount used__
+_In any 'loop' of a circuit, the voltages must balance: the amount generated = the amount used_
 
 #### Ohmslögmálið
 
