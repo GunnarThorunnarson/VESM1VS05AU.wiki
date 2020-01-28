@@ -7,6 +7,7 @@
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
 
 <br>
+
 * [Viðnám og LED: Why use Current Limiting Resistors (5:09 mín)](https://www.youtube.com/watch?v=81zNcctopBI&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=5&t=0s)
 * [Pull-Up viðnám, meða takka og LED (3:51 mín)](https://www.youtube.com/watch?v=wxjerCHCEMg)
 * [Afhverju að nota viðnám með hnapp en ekki bara vír og hve mikið viðnám þarf?](https://www.youtube.com/watch?v=u3Xiy2DVnI4&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=11&t=0s)
