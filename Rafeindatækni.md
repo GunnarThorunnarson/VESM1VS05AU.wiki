@@ -5,7 +5,7 @@
 1. [Leiðari](https://www.instructables.com/lesson/Inductors/)
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
 
-#### Myndbönd
+#### Íhlutir (myndbönd)
 
 * [Viðnám og LED: Why use Current Limiting Resistors (5:09 mín)](https://www.youtube.com/watch?v=81zNcctopBI&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=5&t=0s)
 * [Pull-Up viðnám, meða takka og LED (3:51 mín)](https://www.youtube.com/watch?v=wxjerCHCEMg)
@@ -18,8 +18,6 @@
 #### Ohmslögmálið
 
 * [Ohm's Law](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/)
-* [Ohm’s Law Practice Worksheet With Answers](https://www.allaboutcircuits.com/worksheets/ohms-law-worksheet/)
-
 
 #### Rafrásateikningar 
 
@@ -32,22 +30,20 @@
 
 ## Verkefni og æfingar
 
-#### Tinkercad (gagnvirkar sýndaræfingar)
-
-* [Circuits: Getting Started tutorials](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
+1. [Tinkercad Circuits: Getting Started tutorials](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
    1. Start Simulating 
    1. Editing Components
    1. Wiring Components
    1. Adding Components
 
-* [Circuits: Skill builders](https://www.tinkercad.com/learn/project-gallery;collectionId=O2OZ3UNJ3OPN41A)
+1. [Tinkercad Circuits: Skill builders](https://www.tinkercad.com/learn/project-gallery;collectionId=O2OZ3UNJ3OPN41A)
    1. Introducing the breadboard
    1. Ohm's Law
    1. Serial and parallel Circuits
 
+1. [All About LEDs: A detailed introduction on how to use LEDs](https://learn.adafruit.com/all-about-leds/overview)
 
-#### Tutorials: Verklegar æfingar 
-* [All About LEDs: A detailed introduction on how to use LEDs](https://learn.adafruit.com/all-about-leds/overview)
+1. [Ohm’s Law Practice Worksheet With Answers](https://www.allaboutcircuits.com/worksheets/ohms-law-worksheet/)
 
 
 <!--
