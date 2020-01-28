@@ -1,15 +1,9 @@
-#### Lesefni
+#### Íhlutir (vefgreinar)
 
 1. [Takkar](https://www.instructables.com/lesson/Switches/)
 1. [Viðnám](https://www.instructables.com/lesson/Resistors/)
 1. [Leiðari](https://www.instructables.com/lesson/Inductors/)
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
-
-<!-- 
-Tækla í VESM2
-1. [Capacitors](https://www.instructables.com/lesson/Capacitors-2/)
-1. [Transistors](https://www.instructables.com/lesson/Transistors/)
--->
 
 #### Myndbönd
 
