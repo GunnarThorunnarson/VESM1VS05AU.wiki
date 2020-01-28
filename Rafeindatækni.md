@@ -1,12 +1,12 @@
 
-### Íhlutir (vefgreinar)
+#### Íhlutir 
 
 1. [Takkar](https://www.instructables.com/lesson/Switches/)
 1. [Viðnám](https://www.instructables.com/lesson/Resistors/)
 1. [Leiðari](https://www.instructables.com/lesson/Inductors/)
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
 
-### Íhlutir (myndbönd)
+<br><br>
 
 * [Viðnám og LED: Why use Current Limiting Resistors (5:09 mín)](https://www.youtube.com/watch?v=81zNcctopBI&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=5&t=0s)
 * [Pull-Up viðnám, meða takka og LED (3:51 mín)](https://www.youtube.com/watch?v=wxjerCHCEMg)
