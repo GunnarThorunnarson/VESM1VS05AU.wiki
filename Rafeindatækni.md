@@ -27,7 +27,7 @@
 
 #### Að nota mælitæki
 
-*[How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/introduction)
+* [How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/introduction)
 
 
 ## Verkefni og æfingar
