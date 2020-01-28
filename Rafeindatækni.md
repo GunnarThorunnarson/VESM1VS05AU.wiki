@@ -40,8 +40,8 @@ _In any 'loop' of a circuit, the voltages must balance: the amount generated = t
    1. Serial and parallel Circuits
 
 
-#### Verklegar æfingar 
-1. [All About LEDs: A detailed introduction on how to use LEDs](https://learn.adafruit.com/all-about-leds/overview)
+#### Tutorials: Verklegar æfingar 
+* [All About LEDs: A detailed introduction on how to use LEDs](https://learn.adafruit.com/all-about-leds/overview)
 
 
 <!--
