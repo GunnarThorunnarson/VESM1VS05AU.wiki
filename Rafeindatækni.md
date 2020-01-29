@@ -15,7 +15,7 @@
 * [Ohm's Law](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/)
 
 
-#### Rafrásir 
+#### Rafrásir (rað- og hliðtengd)
 
 * [What are “Series” and “Parallel” Circuits?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/what-are-series-and-parallel-circuits/)
 * [Einfaldar raðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/)
