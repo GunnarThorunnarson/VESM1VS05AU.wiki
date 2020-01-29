@@ -56,17 +56,9 @@
 
 1. [Ohm’s Law Practice Worksheet With Answers](https://www.allaboutcircuits.com/worksheets/ohms-law-worksheet/)
 
-<!--
 1. [Series-Parallel DC Circuits](https://www.allaboutcircuits.com/worksheets/series-parallel-dc-circuits/)
--->
-<!--
-* Aflgjafi
-* Leiðarar og að strípa vír
-* Led og viðnám.
-* Samsetning og rás
-* Að nota mælir
-* Að lesa og teikna rafmagnsteikningu
 
+<!--
 
 #### Ítarefni (skoða betur)
 
