@@ -34,8 +34,7 @@
 
 * [How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/introduction)
 
-
-#### Viðnám (myndbönd)
+#### Viðnám og takki (myndbönd)
 
 * [Viðnám og LED: Why use Current Limiting Resistors (5:09 mín)](https://www.youtube.com/watch?v=81zNcctopBI&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=5&t=0s)
 * [Pull-Up viðnám, meða takka og LED (3:51 mín)](https://www.youtube.com/watch?v=wxjerCHCEMg)
