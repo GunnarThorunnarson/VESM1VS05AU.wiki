@@ -14,7 +14,7 @@
 
 * [Ohm's Law](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/)
 
-<!--
+
 #### Rafrásir 
 
 * [What are “Series” and “Parallel” Circuits?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/what-are-series-and-parallel-circuits/)
@@ -22,9 +22,8 @@
 * [Einfaldar hliðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
 * [What is a Series-Parallel Circuit?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-7/what-is-a-series-parallel-circuit/)
 
-* [Verkefni: Series-Parallel DC Circuits](https://www.allaboutcircuits.com/worksheets/series-parallel-dc-circuits/)
 
--->
+
 
 #### Rafrásateikningar 
 
@@ -57,7 +56,9 @@
 
 1. [Ohm’s Law Practice Worksheet With Answers](https://www.allaboutcircuits.com/worksheets/ohms-law-worksheet/)
 
-
+<!--
+1. [Series-Parallel DC Circuits](https://www.allaboutcircuits.com/worksheets/series-parallel-dc-circuits/)
+-->
 <!--
 * Aflgjafi
 * Leiðarar og að strípa vír
