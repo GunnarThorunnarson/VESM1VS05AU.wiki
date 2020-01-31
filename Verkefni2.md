@@ -1,7 +1,10 @@
-## Undirbúningur
-Tímaverkefni (verklegt og bóklegt) unnið í kennslutund (2 klst) 5. febrúar
+### Undirbúningur
 
-#### Þekking, skilning og færni
+* tímaverkefni (2 klst) 5. febrúar
+* verklegt og bóklegt
+* gildir 10% af heildareinkunn
+
+#### atriði sem þarf að skoða vel 
 
 * grunnatriði í rafmagnsfræði.
 * tákn og mæleiningar fyrir; spennu, rafmagn, viðnám og kraft.
