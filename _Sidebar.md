@@ -1,6 +1,8 @@
 
 ### Verkefni
 * [Verkefni 1: 3D prentun](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Verkefni-1:-3D-Arduino-hulstur)
+* [Verkefni 2: Undirbúningur](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Verkefni2)
+
 <!--
 * [Verkefni:Inkscape](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-3.2-Geymslukassi) 
 * [Verkefni: Arduino](https://github.com/GunnarThorunnarson/Verksmidja1/wiki/Verkefni-4)
