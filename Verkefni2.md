@@ -4,7 +4,7 @@
 * verklegt og bóklegt
 * gildir 10% af heildareinkunn
 
-#### atriði sem þarf að skoða vel 
+#### Efnisatriði sem þarf að standa skil á
 
 * grunnatriði í rafmagnsfræði.
 * tákn og mæleiningar fyrir; spennu, rafmagn, viðnám og kraft.
