@@ -1,6 +1,6 @@
 
 ### Verkefni
-* [Verkefni 1: 3D prentun](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Verkefni-1:-3D-Arduino-hulstur)
+* [Verkefni 1: 3D prentun](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni1.md)
 * [Verkefni 2: Undirbúningur](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Verkefni2)
 * [Verkefni 3: Lóðun (væntanlegt)]()
 
