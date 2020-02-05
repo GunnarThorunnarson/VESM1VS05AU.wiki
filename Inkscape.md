@@ -6,8 +6,9 @@
 * [Inkscape viðbætur](https://inkscape.org/gallery/=extension/)
 * [A pressfit design](http://wiki.fablab.is/wiki/Inkscape_how_to_make_a_pressfit_design)
 
-#### Æfingaverkefni í Inkscape (væntanlegt)
+#### Æfingaverkefni í Inkscape 
 <!--
 * [Pen tool: kennslumyndband](https://www.linkedin.com/learning/inkscape-essential-training/drawing-with-the-pen-tool?u=26107162)
 -->
 * [Pen tool: æfingaverkefni](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Kennsluefni/03_01_DrawingPen.svg)
+<br> <br> meira væntanlegt
