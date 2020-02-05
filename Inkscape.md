@@ -11,4 +11,4 @@
 * [Pen tool: kennslumyndband](https://www.linkedin.com/learning/inkscape-essential-training/drawing-with-the-pen-tool?u=26107162)
 -->
 * [Pen tool: æfingaverkefni](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Kennsluefni/03_01_DrawingPen.svg)
-<br> <br> meira væntanlegt
+<br> <br> _meira væntanlegt_
