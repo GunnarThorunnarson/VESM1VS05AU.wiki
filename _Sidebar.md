@@ -2,11 +2,11 @@
 ### Verkefni
 * [Verkefni 1 10%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni1.md)
 * [Verkefni 2 10%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni2.md)
-* [Verkefni 3 10% (væntanlegt)]()
-* [Verkefni 4 10% (væntanlegt)]()
-* [Verkefni 5 20% (væntanlegt)]()
-* [Verkefni 6 10% (væntanlegt)]()
-* [Lokaverkefni 30% (væntanlegt)]()
+* [Verkefni 3 10% (væntanlegt)](#)
+* [Verkefni 4 10% (væntanlegt)](#)
+* [Verkefni 5 20% (væntanlegt)](#)
+* [Verkefni 6 10% (væntanlegt)](#)
+* [Lokaverkefni 30%](#)
 
 ### Námsefni
 1. [Tinkercad: 3D hönnunartól](https://www.tinkercad.com/learn/designs)
