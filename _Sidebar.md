@@ -10,8 +10,7 @@
 
 ### Námsefni
 1. [Að búa til Wiki](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/wiki)
-1. [Tinkercad: 3D hönnunartól](https://www.tinkercad.com/learn/designs)
-1. [Tinkercad: Tips and Tricks](https://promoambitions.com/tinkercad/)
+1. [TinkerCad 3D](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Tinkercad-3D)
 1. [Rafmagn](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Rafmagn)
 1. [Rafeindatækni](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Rafeindat%C3%A6kni)
 1. [Inkscape](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Inkscape)
