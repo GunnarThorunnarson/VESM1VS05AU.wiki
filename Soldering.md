@@ -24,7 +24,6 @@
 * [Adafruit Guide To Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools)
 * [Electronics Class: Soldering](https://www.instructables.com/lesson/Soldering-1/)
 * [Getting started with soldering (header)](https://projects.raspberrypi.org/en/projects/getting-started-with-soldering)
-* [How To Solder: A Beginner’s Guide (LED í holu) ](https://www.makerspaces.com/how-to-solder/)
 * [Soldering Tutorial for Beginners: Five Easy Steps (myndband)](https://www.youtube.com/watch?v=Qps9woUGkvI)
 * [Að lóða vír saman](https://www.youtube.com/watch?v=Zu3TYBs65FM)
 
