@@ -7,34 +7,23 @@
 1. [Leiðari](https://www.instructables.com/lesson/Inductors/)
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
 
-#### Kirchhoff's Voltage Law (KVL)
-* _In any 'loop' of a circuit, the voltages must balance: the amount generated = the amount used_
-
-#### Ohmslögmálið
+#### Lögmál
+* Kirchhoff's Voltage Law (KVL) _In any 'loop' of a circuit, the voltages must balance: the amount generated = the amount used_
 * [Ohm's Law](https://www.allaboutcircuits.com/textbook/direct-current/chpt-2/voltage-current-resistance-relate/)
 
 #### Rafrásir (rað- og hliðtengd)
 * [What are “Series” and “Parallel” Circuits?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/what-are-series-and-parallel-circuits/)
 * [Einfaldar raðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/)
 * [Einfaldar hliðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
-<!--
-* [What is a Series-Parallel Circuit?](https://www.allaboutcircuits.com/textbook/direct-current/chpt-7/what-is-a-series-parallel-circuit/)
--->
 
-#### Ýmislegt, myndbönd
+
+#### Ýmislegt (myndbönd)
 
 * [How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/introduction)
 * [Skammhlaup, sýnidæmi](https://www.youtube.com/watch?v=RjdyCXmDtb8)
 * [Rafrásateikningar](https://www.youtube.com/watch?v=AAsxnT8Rw9M&list=PLRIGIzu0Z7KlgW8opExMBJRRqzabtFUkC&index=2)
 
-
-<!--
-* [Viðnám og LED: Why use Current Limiting Resistors (5:09 mín)](https://www.youtube.com/watch?v=81zNcctopBI&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=5&t=0s)
-* [Pull-Up viðnám, meða takka og LED (3:51 mín)](https://www.youtube.com/watch?v=wxjerCHCEMg)
-* [Afhverju að nota viðnám með hnapp en ekki bara vír og hve mikið viðnám þarf?](https://www.youtube.com/watch?v=u3Xiy2DVnI4&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=11&t=0s)
--->
-
-## Verkefni og æfingar
+### Tutorials
 
 1. [Tinkercad Circuits: Getting Started tutorials](https://www.tinkercad.com/learn/project-gallery;collectionId=OIYJ88OJ3OPN3EA)
    1. Start Simulating 
