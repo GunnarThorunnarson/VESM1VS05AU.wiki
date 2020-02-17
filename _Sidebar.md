@@ -2,11 +2,13 @@
 ### Verkefni
 * [Verkefni 1 10%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni1.md)
 * [Verkefni 2 10%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni2.md)
-* [Verkefni 3 10% (væntanlegt)](#)
+* [Verkefni 3 10%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni3.md)
+<!--
 * [Verkefni 4 10% (væntanlegt)](#)
 * [Verkefni 5 20% (væntanlegt)](#)
 * [Verkefni 6 10% (væntanlegt)](#)
 * [Lokaverkefni 30%](#)
+-->
 
 ### Námsefni
 1. [Að búa til Wiki](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Wiki)
