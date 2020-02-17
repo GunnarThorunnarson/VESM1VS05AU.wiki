@@ -16,13 +16,6 @@
 * [Einfaldar raðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-series-circuits/)
 * [Einfaldar hliðtengdar rásir](https://www.allaboutcircuits.com/textbook/direct-current/chpt-5/simple-parallel-circuits/)
 
-<!--
-#### Pull-Up viðnám
-* [Viðnám og LED: Why use Current Limiting Resistors (5:09 mín)](https://www.youtube.com/watch?v=81zNcctopBI&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=5&t=0s)
-* [Pull-Up viðnám, meða takka og LED (3:51 mín)](https://www.youtube.com/watch?v=wxjerCHCEMg)
-* [Afhverju að nota viðnám með hnapp en ekki bara vír og hve mikið viðnám þarf?](https://www.youtube.com/watch?v=u3Xiy2DVnI4&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=11&t=0s)
--->
-
 #### Ýmislegt (myndbönd)
 
 * [How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/introduction)
@@ -48,9 +41,3 @@
 
 1. [Series-Parallel DC Circuits](https://www.allaboutcircuits.com/worksheets/series-parallel-dc-circuits/)
 
-<!--
-
-#### Ítarefni (skoða betur)
-
-* [Basic Electronics Skills for Robotics](https://www.instructables.com/lesson/Basic-Electronics-Skills-for-Robotics/)
--->
