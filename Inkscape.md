@@ -15,7 +15,14 @@
 * þykkt á plexigleri er 3mm, þykkt á krossviði er um 4-6 mm
 * Laser eltir litalínur, laserprentari ræður við max 4 liti.
 
-#### Tabbed Box Maker extension. Helstu mál í mm fyrir box:
+### Tabbed Box Maker extension í Inkscape. 
+[BoxMaker](https://github.com/paulh-rnd/TabbedBoxMaker)
+  - sækja .pth og .inx skrár (afþjappa)
+  - setja skrár td. í C:\Program Files\Inkscape\share\extensions  eða þar sem Inkscap er vistað.
+  - í Inkscape sjá Extensions -> Laser Tools
+ 
+#### Helstu mál (mm) fyrir box utan um Arduino og brauðbretti:
+
 * Length: 170
 * Width: 120
 * Height: 40
