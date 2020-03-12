@@ -10,8 +10,16 @@
 * [Pen tool: kennslumyndband](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Kennsluefni/drawpen.webm)
 * [Pen tool: æfingaverkefni](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Kennsluefni/03_01_DrawingPen.svg)
 
-#### Varðandi Laserprentun
+#### Varðandi Laserprentun, nokkrir punktar
 * Þykkt línu skiptir ekki máli fyrir laserprentun, fer bara í miðju. 0.4 mm skurður
 * þykkt á plexigleri er 3mm, þykkt á krossviði er um 4-6 mm
 * Laser eltir litalínur, laserprentari ræður við max 4 liti.
+
+#### Tabbed Box Maker extension. Helstu mál í mm fyrir box:
+* Length: 170
+* Width: 120
+* Height: 40
+* Maximum/Preferred Tab Width 15
+* Material Thickness: 3.10
+* Kerf: 0.2
 
