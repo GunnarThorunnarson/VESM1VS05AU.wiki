@@ -1,5 +1,5 @@
 #### Inkscape tutorials
-
+* [Inkscape grunnatriði (á íslensku)](https://www.youtube.com/playlist?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
 * [Inkscape learn](https://inkscape.org/learn/)
 * [Inkscape Explained](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
 * [Tólin útskýrð](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
