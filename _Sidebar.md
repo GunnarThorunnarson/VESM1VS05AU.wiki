@@ -17,5 +17,6 @@
 1. [Rafeindatækni](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Rafeindat%C3%A6kni)
 1. [Inkscape](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Inkscape)
 1. [Lóðun](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Soldering)
+1. [Fab Lab Ísland](https://www.youtube.com/user/fablabisland/videos))
 
 
