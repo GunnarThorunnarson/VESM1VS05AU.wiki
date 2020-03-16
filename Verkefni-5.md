@@ -10,7 +10,6 @@ Búðu til Github wiki síðu sem inniheldur eftirfarandi:
 * Hönnunarteikning (.stl)
 * Ljósmynd af samsetningu (brauðbretti, skynjarar, vírar osfrv.)
 * Myndband af virkni af frumgerð (vantar lóðun og 3D prentun)
-
 * Ljósmynd af lóðun. (eftir páska)
 * Myndband af vikni lokafurðar (eftir páska)
 * Ljósmynd af lokaafurð (eftir páska)
