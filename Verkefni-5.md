@@ -8,11 +8,12 @@
 Búðu til Github wiki síðu sem inniheldur eftirfarandi:
 
 * Hönnunarteikning (.stl)
-* ljósmynd af samsetningu (brauðbretti, skynjarar, vírar osfrv.)
+* Ljósmynd af samsetningu (brauðbretti, skynjarar, vírar osfrv.)
 * Myndband af virkni af frumgerð (vantar lóðun og 3D prentun)
-* ljósmynd af lóðun. (eftir páska)
+
+* Ljósmynd af lóðun. (eftir páska)
 * Myndband af vikni lokafurðar (eftir páska)
-* ljósmynd af lokaafurð (eftir páska)
+* Ljósmynd af lokaafurð (eftir páska)
 
 ## Námsmat og skil
 1. 6% 3D hönnun (frjáls útfærsla).
