@@ -1,6 +1,6 @@
 ### Verkefnalýsing (í vinnslu)
 
-* Í þessu verkefni ætlar þú að smíða frá grunni spilið Simon. 
+* Í þessu verkefni ætlar þú að smíða frá grunni, spilið [Simon Says](https://en.wikipedia.org/wiki/Simon_(game)). 
 * Fylgdu eftirfarandi tutorial: [Simon Says](https://www.instructables.com/id/Arduino-Simple-Simon-Says-Game/) 
 * Gerðu þína eigin 3D hönnun (frjáls útfærsla) með Tinkercad. Hér er metnaðarfullt [hönnunar sýnidæmi](https://www.youtube.com/watch?v=MDbnw7U_0-Q&vl=en).
 * Verkefnið er verklegt og gildir 20% af heildareinkunn.
