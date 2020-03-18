@@ -2,8 +2,7 @@
 #### Íhlutir 
 1. [Getting Started With Electronics](https://www.instructables.com/lesson/Getting-Started-With-Electronics/)
 1. [Takkar](https://www.instructables.com/lesson/Switches/)
-1. [Viðnám](https://www.instructables.com/lesson/Resistors/)
-   * [Viðnámslitahringja reiknivél](http://resistor.cherryjourney.pt/) 
+1. [Viðnám](https://www.instructables.com/lesson/Resistors/) og [Viðnámslitahringja reiknivél](http://resistor.cherryjourney.pt/) 
 1. [Leiðari](https://www.instructables.com/lesson/Inductors/)
 1. [Diodes](https://www.instructables.com/lesson/Diodes/)
 
