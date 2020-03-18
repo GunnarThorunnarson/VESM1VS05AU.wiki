@@ -1,5 +1,4 @@
 #### Lesefni á ensku
-
 * [Lesson 3: Electricity](https://www.instructables.com/lesson/Electricity-2/)
 
 #### Lesefni á íslensku.
@@ -11,8 +10,3 @@
 1. [How Elecricity works (10 mín)](https://www.youtube.com/watch?v=mc979OhitAg)
 1. [Brief Intro to Voltage, Current, and Power (3:35 mín)](https://www.youtube.com/watch?v=lYZUXV-v71Y&list=PLRIGIzu0Z7KlfGFD6gd0eMX0ozfJyrQL-&index=2&t=0s)
 1. [Difference between AC and DC Current Explained (4:20 mín)](https://www.youtube.com/watch?v=vN9aR2wKv0U)
-
-<!--
-#### Ítarefni
-* [Direct Current (DC)](https://www.allaboutcircuits.com/textbook/direct-current/)
--->
