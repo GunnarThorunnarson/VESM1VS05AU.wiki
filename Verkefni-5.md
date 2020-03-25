@@ -58,3 +58,5 @@ Ræstu nú Arduino forritið og tengdu Arduino tölvuna þína með USB snúrunn
 ![Library install](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Myndir/arduino_library_2.png)
 
 Það er villa í kóðanum sem er á [Simon Says tutorial](https://www.instructables.com/id/Arduino-Simple-Simon-Says-Game/) vefsíðunni. Villurnar eru í línum 15 og 16 ca., þar er verið að skilgreina 2 fylki (button og ledpin) sem boolean en það þarf að skilgreina þau sem int. Villan lýsir sér þannig að það kviknar ekki á neinum led perum en tónlistin spilar eðlilega.
+<br>
+* [Arduino forritunarmálið (C++)](https://www.arduino.cc/reference/en/) 
