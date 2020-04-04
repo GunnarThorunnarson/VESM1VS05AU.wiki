@@ -6,7 +6,8 @@ TinkerCad: https://www.tinkercad.com/
 * [Tinkercad: Tips and Tricks (myndbönd)](https://promoambitions.com/tinkercad/)
 
 
-## Að skila verkefni gert í TinkerCad til kennara.
+## Að skila verkefni sem er gert í TinkerCad til kennara.
+1. Ef verkefnið er **public** afritaðu tengilinn í vafranum og skilaðu.
 1. Smelltu á Share hnappinn (í hægra efra horni ) í TinkerCad verkefni.
 ![Share](https://github.com/GunnarThorunnarson/VESM2VT05BU/blob/master/Myndir/Share.png)
 1. Smelltu svo þar á **Snapshot of your design** til að fá mynd af TinkerCad tengingum.
@@ -23,8 +24,8 @@ TinkerCad: https://www.tinkercad.com/
 1. Svo í Properties skaltu velja public.
 ![Properties](https://github.com/GunnarThorunnarson/VESM2VT05BU/blob/master/Myndir/PropertyPublicPrivate.png)
 
-## Að deila (e. share) TinkerCad tengil.
-1. Byrjaðu á því að gera verkefnið **public** (sjá hér að ofan).
+## Að deila (e. share) TinkerCad tengil þannig að sá sem fær tengil (t.d. kennari) getur breytt því
+1. Byrjaðu á því að gera verkefnið **public**.
 1. Smelltu svo á Share hnapp (hægra efra horni) inn í verkefninu.
 1. Smelltu á Invite people hnapp
 ![Invite people](https://github.com/GunnarThorunnarson/VESM2VT05BU/blob/master/Myndir/InviteSnapshot.png)
