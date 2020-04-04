@@ -8,6 +8,8 @@ TinkerCad: https://www.tinkercad.com/
 
 ## Að skila verkefni sem er gert í TinkerCad til kennara.
 1. Ef verkefnið er **public** afritaðu tengilinn í vafranum og skilaðu.
+
+#### Einnig gott að gera en ekki nauðsynlegt:
 1. Smelltu á Share hnappinn (í hægra efra horni ) í TinkerCad verkefni.
 ![Share](https://github.com/GunnarThorunnarson/VESM2VT05BU/blob/master/Myndir/Share.png)
 1. Smelltu svo þar á **Snapshot of your design** til að fá mynd af TinkerCad tengingum.
