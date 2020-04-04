@@ -6,7 +6,7 @@ TinkerCad: https://www.tinkercad.com/
 * [Tinkercad: Tips and Tricks (myndbönd)](https://promoambitions.com/tinkercad/)
 
 
-## Að skila verkefni til kennara.
+## Að skila verkefni gert í TinkerCad til kennara.
 1. Smelltu á Share hnappinn (í hægra efra horni ) í TinkerCad verkefni.
 ![Share](https://github.com/GunnarThorunnarson/VESM2VT05BU/blob/master/Myndir/Share.png)
 1. Smelltu svo þar á **Snapshot of your design** til að fá mynd af TinkerCad tengingum.
