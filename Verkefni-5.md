@@ -18,7 +18,7 @@ Búðu til Github wiki síðu sem inniheldur eftirfarandi:
 
 ## Námsmat og skil
 1. 9% 3D hönnun (frjáls útfærsla).
-1. 9% Rafeindatækni og samsetning í TinkerCad; Arduino, brauðbretti, vírar, buzzer, viðnám, led, hnappar osfrv.
+1. 9% Rafeindatækni og samsetning; Arduino, brauðbretti, vírar, buzzer, viðnám, led, hnappar osfrv.
 1. 2% Kóðavirkni.
 
 <br>
