@@ -17,5 +17,5 @@
 1. [Lóðun](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Soldering)
 1. [Fab Lab Ísland](https://www.youtube.com/user/fablabisland/videos)
 1. [Arduino forritun (C++)](https://www.arduino.cc/reference/en/)
-
+1. [Bitar](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Uppl%C3%BDsingar-%C3%AD-t%C3%B6lvum)
 
