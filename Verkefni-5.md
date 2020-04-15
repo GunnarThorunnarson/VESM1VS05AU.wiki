@@ -4,17 +4,20 @@
 * Í þessu verkefni ætlar þú að smíða frá grunni, spilið [Simon Says](https://en.wikipedia.org/wiki/Simon_(game)). 
 * Fylgdu skrefi 1 - 3 í [Simon Says tutorial](https://www.instructables.com/id/Arduino-Simple-Simon-Says-Game/) 
 * Gerðu þína eigin 3D hönnun með Tinkercad (skref 6 í tutorial). Hér er metnaðarfullt [hönnunar sýnidæmi](https://www.youtube.com/watch?v=MDbnw7U_0-Q&vl=en).
+<!--
 * Lóðun og samsetning (skref 4, 5 og 7 í tutorial) verður framkvæmt eftir páska.
-
+-->
 ## Skýrsla 
 Búðu til Github wiki síðu sem inniheldur eftirfarandi:
 
 * Hönnunarteikning (.stl)
 * Ljósmynd af samsetningu (brauðbretti, skynjarar, vírar osfrv.)
 * Myndband af virkni af frumgerð (án lóðunar og 3D prentun)
+<!-- 
 * Ljósmynd af lóðun. (eftir páska)
 * Myndband af vikni lokafurðar (eftir páska)
 * Ljósmynd af lokaafurð (eftir páska)
+-->
 
 ## Námsmat og skil
 1. 9% 3D hönnun (frjáls útfærsla).
