@@ -44,7 +44,7 @@ Gefið er heilt fyrir fullnægjandi lausn og svör, hálft ef ábótavant eða s
 Skilaðu á Innu vefslóð á Github wiki vefsíðu sem inniheldur:
 
 1. TinkerCad tengla á lausnir (muna að hafa public).
-2.[Skjámyndbandsupptöku](https://screencast-o-matic.com) af virkni í TinkerCad.
+2. [Skjámyndbandsupptöku](https://screencast-o-matic.com) af virkni í TinkerCad.
 3. Myndbönd af virkni úr verklegum tilraunum.
 4. Svör við spurningum.
 
