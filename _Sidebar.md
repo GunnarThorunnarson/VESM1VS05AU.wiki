@@ -6,7 +6,7 @@
 * [Verkefni 4 10%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni4.md)
 * [Verkefni 5 20%](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Verkefni-5)
 * [Verkefni 6 10%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/verkefni6.md)
-
+* [Lokaverkefni 30%](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Verkefni/lokaverkefni.md)
 
 ### Námsefni
 1. [Að búa til Wiki](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Wiki)
