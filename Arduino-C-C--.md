@@ -1,0 +1,2 @@
+- [Samanburður á Python og Arduino C/C++](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Myndir/CogPython.pdf)
+- [Arduino C/C++](https://www.arduino.cc/reference/en/)
