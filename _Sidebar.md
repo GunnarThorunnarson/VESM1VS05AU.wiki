@@ -16,6 +16,6 @@
 1. [Inkscape](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Inkscape)
 1. [Lóðun](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Soldering)
 1. [Fab Lab Ísland](https://www.youtube.com/user/fablabisland/videos)
-1. [Arduino forritun (C++)](https://www.arduino.cc/reference/en/)
+1. [Arduino forritun](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Arduino-forritun)
 1. [Bitar](https://github.com/GunnarThorunnarson/VESM1VS05AU/wiki/Bitar)
 
